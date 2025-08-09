@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+h1 {
+    margin-top: 40px;
+    font-size: 26px;
+    color: white;
+    text-shadow: 1px 1px 2px #00000088;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Botón Calcular */
+button[onclick] {
+    background-color: #4caf50;
+    color: white;
+}
+
+button[onclick]:hover {
+    background-color: #388e3c;
+}
+
+/* Botón Regresar */
+a button {
+    background-color: #f44336;
+    color: white;
+    margin-top: 20px;
+}
+
+a button:hover {
+    background-color: #c62828;
+}
+
+#resultado {
+    margin-top: 30px;
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.2);
+    font-size: 18px;
+}
